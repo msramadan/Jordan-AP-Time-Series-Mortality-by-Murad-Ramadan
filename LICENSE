@@ -1,21 +1,23 @@
-MIT License
+Creative Commons CC BY-NC-ND 4.0
 
 Copyright (c) 2025 msramadan
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The contents of this repository are strictly restricted. By accessing this repository, you agree to the following terms:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+### Data and Documentation
+All data, documentation, and non-software assets in this repository are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International (CC BY-NC-ND 4.0)** license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Under this license, you are permitted to download and share the material only if you adhere to the following conditions:
+* **Attribution:** You must give appropriate credit to the original author.
+* **Non-Commercial:** You may not use this material for any commercial purposes whatsoever.
+* **No Derivatives:** If you remix, transform, or build upon the material, you may not distribute the modified material.
+
+To view a copy of this license, visit [Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org).
+
+### Code and Software
+All source code and software scripts within this repository are **All Rights Reserved**. No permission is granted for anyone to copy, modify, merge, publish, distribute, sublicense, or sell copies of the software except for the author.
+
+---
+
+## 🔒 Access Notice
+If you require permissions beyond the scope of this license (e.g., commercial use or derivative research), you must contact the repository owner directly to obtain explicit, written permission.
